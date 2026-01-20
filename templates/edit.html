@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar tarjeta</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Editar Tarjeta</h1>
+
+<form method="POST">
+    <input type="text" name="title" value="{{ card.title }}" required>
+    <textarea name="description" required>{{ card.description }}</textarea>
+    <input type="url" name="link" value="{{ card.link }}" required>
+    <button type="submit">Guardar cambios</button>
+</form>
+
+<a href="/" class="btn">⬅ Volver</a>
+
+</body>
+</html>

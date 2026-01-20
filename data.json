@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "IMP01",
+        "description": "Impresora 1",
+        "link": "http://192.168.1.106",
+        "color": "#1e1b5c"
+    },
+    {
+        "id": 2,
+        "title": "IMP02",
+        "description": "Impresora 2",
+        "link": "http://192.168.1.107",
+        "color": "#6ffb94"
+    },
+    {
+        "id": 3,
+        "title": "Zprint03",
+        "description": "Impresora grande",
+        "link": "http://192.168.1.108",
+        "color": "#6bc3be"
+    }
+]

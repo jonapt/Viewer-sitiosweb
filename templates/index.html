@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mis Tarjetas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Impresoras-3D</h1>
+<a href="/add" class="btn">➕ Añadir impresoras</a>
+
+<div class="cards">
+    {% for card in cards %}
+         <div class="card" style="border-left: 8px solid {{ card.color }}">
+    <a href="{{ card.link }}" target="_blank">
+        <h2>{{ card.title }}</h2>
+        <p>{{ card.description }}</p>
+    </a>
+    <a href="/edit/{{ card.id }}" class="edit">✏️ Editar</a>
+</div>
+
+    {% endfor %}
+</div>
+
+</body>
+</html>
